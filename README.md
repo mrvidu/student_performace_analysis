@@ -1,5 +1,15 @@
 # Intelligent Student Performance Analytics - V2 (Multi-Dataset)
 
+## Anstract
+
+This study analyzes two educational datasets to predict student success and optimize learning strategies using engineered features like engagement, performance, and attendance. Supervised and unsupervised models (ROC AUC > 0.97) identify key predictors, four student archetypes, and patterns linking disengagement to failure, enabling targeted interventions and early-warning systems.
+
+## Conclusion
+
+This study demonstrates that data mining effectively identifies at-risk students and reveals universal engagement-driven success patterns across datasets. Predictive models (ROC AUC > 0.85) are suitable for early-warning systems, while clustering and association rules support targeted interventions through four student archetypes. Future work includes temporal feature engineering, deep learning on event logs, and evaluating the real-world impact of interventions.
+
+
+
 ## Table of Contents
 
 1. **Google Drive Mount and Library Imports**
